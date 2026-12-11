@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0058-length-of-last-word) |
+| [0242-valid-anagram](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0344-reverse-string) |
 | [0520-detect-capital](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -20,4 +21,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
