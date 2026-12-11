@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1768-merge-strings-alternately](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/1768-merge-strings-alternately) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2390-removing-stars-from-a-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2390-removing-stars-from-a-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,4 +66,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0014-longest-common-prefix) |
+## Stack
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2390-removing-stars-from-a-string) |
+## Simulation
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
