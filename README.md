@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0014-longest-common-prefix) |
+| [0048-rotate-image](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0189-rotate-array](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0189-rotate-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -85,5 +86,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0189-rotate-array) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
