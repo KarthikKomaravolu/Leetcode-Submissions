@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0151-reverse-words-in-a-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0189-rotate-array](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0283-move-zeroes) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Hash Table
 |  |
