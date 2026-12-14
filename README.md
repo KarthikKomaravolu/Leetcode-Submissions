@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0189-rotate-array](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0283-move-zeroes) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Hash Table
@@ -44,12 +45,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0049-group-anagrams) |
+| [0217-contains-duplicate](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0049-group-anagrams) |
+| [0217-contains-duplicate](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0242-valid-anagram) |
 ## Queue
 |  |
