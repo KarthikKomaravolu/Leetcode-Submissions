@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0349-intersection-of-two-arrays) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0387-first-unique-character-in-a-string) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
