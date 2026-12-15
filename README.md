@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0014-longest-common-prefix) |
+| [0035-search-insert-position](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0128-longest-consecutive-sequence) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0035-search-insert-position) |
 | [0349-intersection-of-two-arrays](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0704-binary-search) |
 ## Union-Find
