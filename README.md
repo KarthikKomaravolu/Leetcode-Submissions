@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0560-subarray-sum-equals-k) |
+| [0682-baseball-game](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0704-binary-search) |
 | [0977-squares-of-a-sorted-array](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2073-time-needed-to-buy-tickets) |
@@ -104,11 +105,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0682-baseball-game) |
 | [2390-removing-stars-from-a-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0067-add-binary) |
+| [0682-baseball-game](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0682-baseball-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2390-removing-stars-from-a-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2390-removing-stars-from-a-string) |
 ## Math
