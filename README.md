@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0704-binary-search) |
 | [0977-squares-of-a-sorted-array](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0977-squares-of-a-sorted-array) |
+| [2073-time-needed-to-buy-tickets](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Hash Table
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0387-first-unique-character-in-a-string) |
+| [2073-time-needed-to-buy-tickets](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2073-time-needed-to-buy-tickets) |
 ## Counting
 |  |
 | ------- |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0067-add-binary) |
+| [2073-time-needed-to-buy-tickets](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2390-removing-stars-from-a-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2390-removing-stars-from-a-string) |
 ## Math
 |  |
