@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0128-longest-consecutive-sequence) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0283-move-zeroes) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0682-baseball-game](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0682-baseball-game) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2390-removing-stars-from-a-string](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/2390-removing-stars-from-a-string) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0069-sqrtx) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/KarthikKomaravolu/Leetcode-Submissions/tree/master/0189-rotate-array) |
 ## Matrix
 |  |
